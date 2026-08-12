@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tirthankar Roy</title><style>
+:root{
+  --navy:#173b58;--navy-dark:#0f2b42;--blue:#2876a1;--orange:#d88a2f;
+  --ink:#242a2f;--muted:#68747d;--line:#dfe5e9;--soft:#f4f6f7;--page:#ffffff;
+  --side:#e9ebec;--shadow:0 14px 38px rgba(22,51,72,.09);--max:1060px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--side);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.58;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-underline-offset:3px}a:hover{color:var(--orange)}
+.site{width:min(var(--max),100%);margin:0 auto;min-height:100vh;background:var(--page);box-shadow:0 0 40px rgba(0,0,0,.055)}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{min-height:68px;display:flex;align-items:center;justify-content:center;gap:0;padding:0 28px;overflow-x:auto;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}
+.nav a{position:relative;display:block;padding:24px 20px 21px;text-decoration:none;color:#3e4950;font-size:14px;font-weight:700;white-space:nowrap;letter-spacing:.01em}
+.nav a:after{content:"";position:absolute;left:20px;right:20px;bottom:14px;height:2px;background:transparent}.nav a.active{color:var(--navy)}.nav a.active:after,.nav a:hover:after{background:var(--orange)}
+.logo-wrap{padding:28px 40px 4px}.logo-image{display:block;width:100%;height:auto;margin:auto}
+main{padding:36px 64px 66px}
+.home-main{padding-top:24px}
+h1,h2,h3{font-weight:600;color:var(--navy-dark);line-height:1.22}
+h1{font-size:34px;margin:0 0 36px}h2{font-size:23px;margin:44px 0 22px}h3{font-size:18px;margin:32px 0 16px}
+.section-title{font-size:24px;margin:26px 0 20px;color:var(--navy);padding-bottom:10px;border-bottom:2px solid var(--orange)}
+.content-section{margin:0 0 54px}.content-section+.content-section{padding-top:8px}
+.feature-image{width:100%;height:auto;display:block;border-radius:5px;border:1px solid #d5dadd;background:#eee}
+.lead-copy{font-size:17px;line-height:1.72;color:#47525a;margin:22px 0 38px}
+.profile-block{display:grid;grid-template-columns:268px 1fr;gap:42px;align-items:start;margin-top:42px;padding-top:34px;border-top:1px solid var(--line)}
+.profile-photo{width:268px;height:268px;object-fit:cover;border-radius:4px;box-shadow:var(--shadow)}
+.profile-block h1{font-size:34px;margin:0 0 16px}.profile-block p{margin:5px 0;font-size:16px}.profile-block .email{font-size:20px;font-weight:700;margin-top:22px;color:var(--navy)}
+.page-title{font-size:34px;margin-bottom:28px}.heading{font-size:22px;margin:42px 0 18px;padding-bottom:9px;border-bottom:1px solid var(--line);color:var(--navy)}
+.entry-list{display:grid;gap:12px}.entry{padding:16px 18px;border:1px solid var(--line);border-left:3px solid var(--orange);background:#fff;border-radius:4px;box-shadow:0 4px 14px rgba(22,51,72,.035)}.entry p{margin:0}
+.text-list{margin:0;padding-left:22px}.text-list li{margin:0 0 12px;padding-left:5px}.text-list li::marker{color:var(--orange)}
+.cv-section{margin-bottom:40px}.cv-section .heading{margin-top:0}.cv-subheading{font-size:17px;font-weight:700;color:var(--navy);margin:24px 0 12px}
+.member-image{width:100%;height:auto;display:block;margin:34px auto 0;border:1px solid var(--line);border-radius:5px}
+.summary-line{font-size:15px;line-height:1.85;padding:18px 20px;background:var(--soft);border:1px solid var(--line);border-radius:4px;margin-bottom:38px}
+.pub-summary{font-size:15px;line-height:1.8;padding:18px 20px;background:var(--soft);border:1px solid var(--line);border-radius:4px}.note{margin-top:12px;font-style:italic}
+ol.publications{padding-left:28px;margin:0}ol.publications li{padding:0 0 14px 6px;margin:0 0 12px;border-bottom:1px solid #edf0f1;line-height:1.67}ol.publications li::marker{font-weight:700;color:var(--orange)}
+.media-item{padding:18px 0;border-bottom:1px solid var(--line);font-size:16px}.media-item:first-of-type{border-top:1px solid var(--line)}
+.footer{border-top:1px solid var(--line);padding:30px 64px 36px;color:#6a7379;font-size:13px}.footer p{margin:3px 0}.footer strong{color:var(--navy);font-weight:600}
+@media(max-width:760px){body{background:#fff}.site{box-shadow:none}.nav{justify-content:flex-start;padding:0 10px}.nav a{padding:20px 13px 18px;font-size:13px}.nav a:after{left:13px;right:13px;bottom:11px}.logo-wrap{padding:18px 16px 0}main{padding:28px 22px 48px}.footer{padding:26px 22px}.profile-block{grid-template-columns:1fr;gap:24px}.profile-photo{width:220px;height:220px}.section-title{font-size:21px}.page-title{font-size:30px}}
+</style></head><body><div class="site"><header class="topbar"><nav class="nav"><a href="index.html" class="active">Home</a><a href="cv.html">CV</a><a href="team.html">Mentorship</a><a href="grants.html">Grants</a><a href="publications.html">Publications</a><a href="contact.html">Teaching</a><a href="media.html">Media</a></nav></header>
+<div class="logo-wrap"><img class="logo-image" src="https://static.wixstatic.com/media/165c7f_b50f779ece0e4b0a83cc0baf2535ca7a~mv2.jpg/v1/crop/x_0%2Cy_140%2Cw_1280%2Ch_375/fill/w_980%2Ch_287%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/chai.jpg" alt="chai.jpg"></div>
+<main class="home-main">
+<section class="content-section"><h2 class="section-title">Research Interests: Processes</h2><img class="feature-image" src="https://static.wixstatic.com/media/165c7f_3f881ae355a344479d62ed421b1be577~mv2.png/v1/crop/x_0%2Cy_1%2Cw_1626%2Ch_966/fill/w_980%2Ch_587%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/CHAI%20Topics.png" alt="CHAI Topics.png"><p class="lead-copy">Our research interests span interdisciplinary topics in computational hydrology along with AI/ML applications and development. Our work has been supported by NSF, NASA, NOAA, USDA, DoD, and state agencies.</p></section>
+<section class="content-section"><h2 class="section-title">Research Interests: AI/ML</h2><img class="feature-image" src="https://static.wixstatic.com/media/165c7f_30e3be5503ab41beb2e875458892d3ba~mv2.png/v1/fill/w_980%2Ch_453%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/CHAI%20AI.png" alt="CHAI AI.png"></section>
+<section class="profile-block"><img class="profile-photo" src="https://static.wixstatic.com/media/165c7f_ea534b14ae4f4327ad09b495986a4f1f~mv2.jpg/v1/crop/x_0%2Cy_334%2Cw_2000%2Ch_2000/fill/w_268%2Ch_268%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/Profile%20Photo_edited.jpg" alt="The profile photo of Tirthankar Roy."><div><h1>Tirthankar Roy</h1><p>John E. Olsson Associate Professor</p><p>Department of Civil and Environmental Engineering</p><p>School of Computing (By Courtesy)</p><p>University of Nebraska-Lincoln, USA</p><p>Faculty Fellow, Daugherty Water for Food Global Institute</p><p>Fellow, Nebraska Transportation Center</p><p>Fellow, National Strategic Research Institute, University of Nebraska</p><p>Notable Awards: NSF CAREER, DAAD Scholarship</p><p class="email">Email: <a href="mailto:roy@unl.edu">roy@unl.edu</a></p></div></section>
+</main><footer class="footer"><p><strong>Tirthankar Roy</strong></p><p>University of Nebraska-Lincoln</p></footer></div></body></html>
